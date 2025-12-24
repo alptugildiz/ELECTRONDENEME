@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boss Time Notifier</title>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="next-boss-section">
+        <div class="window-controls">
+            <button class="window-btn pin-btn" id="pinBtn" title="Hep Üstte Kal">📌</button>
+            <div class="right-controls">
+                <button class="window-btn minimize-btn" id="minimizeBtn" title="Gizle">−</button>
+                <button class="window-btn close-btn" id="closeBtn" title="Kapat">✕</button>
+            </div>
+        </div>
+        <div class="next-boss-info">
+            <div class="boss-time" id="bossTime">--:--</div>
+            <div class="boss-names" id="bossNames">-</div>
+            <div class="current-time" id="currentTime">--:--</div>
+        </div>
+        <select id="notificationMinutes" class="notification-select">
+            <option value="5">5 dakika</option>
+            <option value="10" selected>10 dakika</option>
+            <option value="15">15 dakika</option>
+            <option value="20">20 dakika</option>
+            <option value="30">30 dakika</option>
+            <option value="60">1 saat</option>
+        </select>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>

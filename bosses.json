@@ -1,0 +1,50 @@
+{
+  "Monday": {
+    "02:15": ["Golden Pig King", "Sangoon"],
+    "04:15": ["Uturi"],
+    "20:00": ["Uturi"],
+    "23:00": ["Golden Pig King", "Sangoon"]
+  },
+  "Tuesday": {
+    "02:15": ["Bulgasal", "Uturi"],
+    "04:15": ["Golden Pig King", "Sangoon"],
+    "20:00": ["Golden Pig King"],
+    "23:00": ["Sangoon", "Uturi"]
+  },
+  "Wednesday": {
+    "02:15": ["Muraka", "Golden Pig King", "Bulgasal"],
+    "04:15": ["Bulgasal"],
+    "06:00": ["Golden Pig King"],
+    "18:00": ["Bulgasal"],
+    "20:00": ["Bulgasal"],
+    "23:00": ["Vell"]
+  },
+  "Thursday": {
+    "02:15": ["Sangoon", "Uturi"],
+    "04:15": ["Golden Pig King"],
+    "06:00": ["Sangoon"],
+    "18:00": ["Uturi"],
+    "23:00": ["Bulgasal", "Uturi"]
+  },
+  "Friday": {
+    "02:15": ["Muraka", "Sangoon", "Golden Pig King"],
+    "04:15": ["Uturi"],
+    "06:00": ["Bulgasal"],
+    "20:00": ["Sangoon"],
+    "23:00": ["Golden Pig King"]
+  },
+  "Saturday": {
+    "02:15": ["Bulgasal", "Uturi"],
+    "04:15": ["Golden Pig King", "Sangoon"],
+    "06:00": ["Bulgasal"],
+    "18:00": ["Bulgasal"],
+    "20:00": ["Uturi", "Golden Pig King"],
+    "23:00": ["Bulgasal", "Sangoon"]
+  },
+  "Sunday": {
+    "04:15": ["Uturi", "Bulgasal"],
+    "06:00": ["Golden Pig King"],
+    "18:00": ["Sangoon"],
+    "20:00": ["Vell"]
+  }
+}

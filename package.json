@@ -1,0 +1,41 @@
+{
+  "name": "boss-time-notifier",
+  "version": "1.0.0",
+  "description": "Boss zamanından 10 dakika önce Telegram bildirimi gönderen masaüstü uygulaması",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --debug",
+    "build": "electron-builder",
+    "make": "electron-builder --win portable"
+  },
+  "keywords": [
+    "electron",
+    "telegram",
+    "notifier"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "node-cron": "^3.0.2",
+    "node-telegram-bot-api": "^0.63.0"
+  },
+  "build": {
+    "appId": "com.boss-notifier.app",
+    "productName": "Boss Time Notifier",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ]
+    }
+  }
+}
